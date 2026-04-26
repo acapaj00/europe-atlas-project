@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [20.872462, 42.57081]}, "properties": {"city_id": "xkx-pristina", "name": "Pristina", "population": null, "is_capital": true}}]}

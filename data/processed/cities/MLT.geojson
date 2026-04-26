@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [14.514711, 35.899732]}, "properties": {"city_id": "mlt-valletta", "name": "Valletta", "population": 368250, "is_capital": true}}]}

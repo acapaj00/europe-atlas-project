@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [19.266307, 42.465972]}, "properties": {"city_id": "mne-podgorica", "name": "Podgorica", "population": 145850, "is_capital": true}}]}

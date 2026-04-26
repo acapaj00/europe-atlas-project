@@ -1,0 +1,42 @@
+# Ruff configuration for europe-atlas-backend.
+# Section 9 of ARCHITECTURE.md mandates pydocstyle on app/routers.
+
+target-version = "py311"
+line-length = 100
+
+[lint]
+select = [
+  "E",
+  "W",
+  "F",
+  "I",
+  "B",
+  "UP",
+  "D",
+]
+
+[lint.per-file-ignores]
+"tests/**/*.py" = ["D", "B008"]
+"scripts/**/*.py" = ["D"]
+# Spec scopes pydocstyle (D) to app/routers/ (§9). Disable D elsewhere in app/.
+"app/__init__.py" = ["D"]
+"app/main.py" = ["D"]
+"app/config.py" = ["D"]
+"app/logging_config.py" = ["D"]
+"app/errors.py" = ["D"]
+"app/middleware/*.py" = ["D"]
+"app/services/*.py" = ["D"]
+"app/geo/*.py" = ["D"]
+"app/models/*.py" = ["D"]
+
+[lint.pydocstyle]
+convention = "google"
+
+[lint.flake8-bugbear]
+extend-immutable-calls = [
+  "fastapi.Depends",
+  "fastapi.Path",
+  "fastapi.Query",
+  "fastapi.Body",
+  "fastapi.Header",
+]

@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [9.51667, 47.133724]}, "properties": {"city_id": "lie-vaduz", "name": "Vaduz", "population": 36281, "is_capital": true}}]}

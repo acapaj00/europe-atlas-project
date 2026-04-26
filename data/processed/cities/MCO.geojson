@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [7.406913, 43.739646]}, "properties": {"city_id": "mco-monaco", "name": "Monaco", "population": 36371, "is_capital": true}}]}

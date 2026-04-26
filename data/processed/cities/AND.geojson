@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [1.526594, 42.510753]}, "properties": {"city_id": "and-andorra", "name": "Andorra", "population": 53998, "is_capital": true}}]}

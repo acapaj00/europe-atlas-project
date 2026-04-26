@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [12.44177, 43.936096]}, "properties": {"city_id": "smr-san-marino", "name": "San Marino", "population": 29579, "is_capital": true}}]}
